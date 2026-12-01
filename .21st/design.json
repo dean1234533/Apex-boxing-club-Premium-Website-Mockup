@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Apex-boxing-club-Premium-Website-Mockup",
+    "productType": null,
+    "stack": []
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "light",
+    "colors": {
+      "paper": "#f1eee7",
+      "ink": "#171b19",
+      "red": "#873e36",
+      "brass": "#b6a084"
+    },
+    "typography": {
+      "display": "Barlow Condensed",
+      "body": "DM Sans",
+      "editorial": "Cormorant Garamond"
+    },
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [
+    "Editorial boxing club direction: warm paper, ink, oxblood, condensed type, square edges, documentary photography.",
+    "Keep native HTML/CSS/JS and timetable/booking interactions; restore reviews as explicitly labelled sample content.",
+    "User refinement: remove decorative arrows, add a brick-red club strip, photographic class panels, a glove still life and a red review carousel.",
+    "Premium refinement: cinematic dark hero, quieter mixed-case headings, oxblood accents, editorial serif details. On mobile the heading overlays the photograph and actions sit in a separate area below. All six cards use independent image layers for hover/focus reveals; touch devices show the photographs."
+  ],
+  "evidence": [],
+  "generatedAt": "2026-12-01T14:34:36.844Z"
+}

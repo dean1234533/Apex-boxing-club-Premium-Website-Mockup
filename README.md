@@ -1,57 +1,54 @@
-# Apex Boxing Club: premium website mockup
+# Apex Boxing Club
 
-**A bold, high-energy website concept for a boxing and fitness club, with classes, a timetable, trial-session booking, and one-to-one coaching. It is designed to convert visitors into members.**
+An editorial website concept for a fictional boxing club. Charcoal, warm ivory and oxblood, a cinematic photographic hero, restrained typography and editorial serif details.
 
-[![Live demo](https://img.shields.io/badge/live-demo-dc2626?style=flat-square)](https://dean1234533.github.io/Apex-boxing-club-Premium-Website-Mockup/)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+## Preview locally
 
-**Live demo:** [dean1234533.github.io/Apex-boxing-club-Premium-Website-Mockup](https://dean1234533.github.io/Apex-boxing-club-Premium-Website-Mockup/)
+No build step or dependencies are needed. From the project directory:
 
-> Apex Boxing Club is a fictional brand. This is a demo site that shows the
-> kind of website I build for boxing clubs, martial arts gyms, and sports clubs.
-
----
-
-## Screenshots
-
-<!-- Add images to docs/screenshots/ and uncomment. -->
-<!-- ![Apex Boxing Club homepage](docs/screenshots/home.png) -->
-
-_Screenshots coming soon. For now, see the [live demo](https://dean1234533.github.io/Apex-boxing-club-Premium-Website-Mockup/)._
-
----
-
-## Features
-
-- A high-impact hero with a clear "book a free trial" call to action
-- Benefits, about, and community sections that build trust
-- **Classes for every level**, plus a **weekly timetable**
-- **Booking** for a week or month of training
-- A one-to-one **personal training** section
-- Results, testimonials, and contact sections
-- A fully responsive, mobile-first layout
-
-## Tech stack
-
-A single, self-contained `index.html` file of hand-written HTML, CSS, and
-vanilla JavaScript. It has no frameworks and no build step.
-
-## Run locally
-
-```bash
-git clone https://github.com/dean1234533/Apex-boxing-club-Premium-Website-Mockup.git
-cd Apex-boxing-club-Premium-Website-Mockup
-open index.html   # or double-click it
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
----
+Then open http://127.0.0.1:4173 in your browser.
 
-## Author
+## Files
 
-Built by **Dean Da Dev**, a UK full-stack developer building web apps, websites,
-and AI tools.
+- `index.html`: page content and accessible native controls
+- `styles.css`: design tokens and responsive layouts
+- `script.js`: mobile navigation, timetable, training-plan summary and enquiry preview
+- `assets/`: locally stored boxing photography
+- `.21st/`: recorded design direction
 
-🌐 [dean-da-dev.co.uk](https://www.dean-da-dev.co.uk/) · 💼 [More projects](https://www.dean-da-dev.co.uk/portfolio) · 🐙 [GitHub](https://github.com/dean1234533)
+## Interactions
+
+The timetable switches between the four supplied sample days. The weekly/monthly planner updates a text summary and transfers the request into the enquiry form. Notes render as plain text. The enquiry form validates required name and email fields and displays a demo status; it does not send or store personal data or make bookings.
+
+Navigation supports keyboard focus, an Escape-to-close mobile menu, a skip link and reduced-motion preferences. Layouts adapt from phone to wide desktop.
+
+## Assets
+
+Photographs from Unsplash, retained from the original concept and stored locally:
+
+- https://images.unsplash.com/photo-1708793726822-2f068637e4ee (image ID: photo-1708793726822-2f068637e4ee)
+- https://images.unsplash.com/photo-1711476326446-bc0b6fffdab3 (image ID: photo-1711476326446-bc0b6fffdab3)
+
+Barlow Condensed, DM Sans and Cormorant Garamond load from Google Fonts, with local system font fallbacks. No icon library or runtime package is required.
+
+The reviews section restores four sample member stories from the original concept, clearly labelled as sample content. Previous/Next buttons change the visible review without automatic rotation.
+
+Additional glove photograph: https://images.unsplash.com/photo-1549719386-74dfcbf7dbed
+
+Built by [Dean Da Dev](https://www.dean-da-dev.co.uk/).
+
+## Card imagery and mobile layout
+
+All six class cards use separate, locally stored image layers. Hover or keyboard focus reveals the image; touch devices display it without requiring hover. Reduced motion disables the transitions. Each full card links to the enquiry section.
+
+The hero heading and introduction overlay the photograph. Its actions and supporting details sit in a separate band underneath, including on mobile.
+
+Additional class images from Unsplash:
+
+- https://images.unsplash.com/photo-1561532325-7d5231a2dede
+- https://images.unsplash.com/photo-1611816153165-fed23698666d
+- https://images.unsplash.com/photo-1773289338378-2d083b1e5b84
