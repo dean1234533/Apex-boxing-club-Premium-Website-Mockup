@@ -43,7 +43,7 @@ Built by [Dean Da Dev](https://www.dean-da-dev.co.uk/).
 
 ## Card imagery and mobile layout
 
-All six class cards use separate, locally stored image layers. Hover or keyboard focus reveals the image; touch devices display it without requiring hover. Reduced motion disables the transitions. Each full card links to the enquiry section.
+All six class cards use separate, locally stored image layers. Hover or keyboard focus reveals the image; phones and tablets reveal each image as its card scrolls into the central reading area, dimming it again outside that area. Reduced motion disables the transitions. Each full card links to the enquiry section.
 
 The hero heading and introduction overlay the photograph. Its actions and supporting details sit in a separate band underneath, including on mobile.
 

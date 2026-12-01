@@ -1614,3 +1614,18 @@ textarea {
     mask-image: none;
   }
 }
+
+/* Touch/tablet cards reveal as they enter the central reading area. */
+.card-scroll-reveal .class-card .class-image {
+  opacity: 0.13;
+}
+.card-scroll-reveal .class-card.is-revealed .class-image,
+.card-scroll-reveal .class-card:focus-within .class-image {
+  opacity: 0.95;
+  transform: scale(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-scroll-reveal .class-card .class-image {
+    transform: none;
+  }
+}

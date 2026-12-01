@@ -238,7 +238,6 @@ document.addEventListener("keydown", (event) => {
     navLinks.classList.remove("open");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "Open menu");
-    menuToggle.setAttribute("aria-label", "Open menu");
   }
 });
 document.querySelector(".form").addEventListener("submit", (event) => {
@@ -264,3 +263,34 @@ document
 document
   .querySelector("#nextReview")
   .addEventListener("click", () => changeReview(1));
+
+// Reveal cards in the reading area on phones and tablets, without scroll handlers.
+const cardRevealMedia = matchMedia(
+  "(hover: none), (pointer: coarse), (max-width: 1024px)",
+);
+const classCards = [...document.querySelectorAll(".class-card")];
+let cardRevealObserver;
+
+function configureCardReveals() {
+  cardRevealObserver?.disconnect();
+  classCards.forEach((card) => card.classList.remove("is-revealed"));
+  const enabled = cardRevealMedia.matches && "IntersectionObserver" in window;
+  document.documentElement.classList.toggle("card-scroll-reveal", enabled);
+  if (!enabled) return;
+
+  cardRevealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle(
+          "is-revealed",
+          entry.isIntersecting && entry.intersectionRatio >= 0.2,
+        );
+      });
+    },
+    { rootMargin: "-18% 0px -18% 0px", threshold: 0.2 },
+  );
+  classCards.forEach((card) => cardRevealObserver.observe(card));
+}
+
+cardRevealMedia.addEventListener("change", configureCardReveals);
+configureCardReveals();
